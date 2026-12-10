@@ -4,18 +4,6 @@ An independently installable research companion to [Pranav Singh's expsolve](htt
 
 This is a standalone extension repository, not an official expsolve release. Pranav's original implementation is not redistributed here. The extension was initially published in [AndreiDaroti/expsolve](https://github.com/AndreiDaroti/expsolve/tree/main/extensions/spin_circuits) and is being continued here with explicit migration commits.
 
-## Executed example: adaptive two-spin dynamics
-
-The [adaptive dynamics notebook](extensions/spin_circuits/notebooks/validation_09_adaptive_dynamics.ipynb) includes fresh saved plots and numerical outputs from a complete clean-kernel run on **9 December 2026**, including its Qiskit checks.
-
-![Adaptive state populations compared with SciPy DOP853, and accumulated phase-aligned state error](extensions/spin_circuits/assets/adaptive_diagnostics.png)
-
-![Accepted splitting method at each interval and local estimate relative to the acceptance threshold](extensions/spin_circuits/assets/adaptive_solver_selection.png)
-
-For this driven two-spin example, 32 intervals select Lie–Trotter 3 times, Strang 27 times, and CF42 with Yoshida-4 twice. Final phase-aligned state distance against SciPy DOP853 is approximately **2.02 × 10⁻⁴**. The local disagreement estimate used for acceptance is distinct from this accumulated error and is not a rigorous global error bound. Qiskit results are ideal circuit simulations, not hardware measurements.
-
-The brute-force and split-step notebooks carry explicit partial-execution labels: their static sections passed, while their long driven three-spin sections have not been fully rerun. See the [validation report](extensions/spin_circuits/docs/validation_report.md) for exact scope.
-
 ## Installation
 
 ```bash
